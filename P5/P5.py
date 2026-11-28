@@ -26,20 +26,20 @@ def cargaAutomata(archivo):
 
 def cerraduraEpsilon(transiciones, estados):
     CE = []
-    pila = []
+    noCalculados = []
     for estado in estados:
         if estado not in CE:
             CE.append(estado)
-            pila.append(estado)
+            noCalculados.append(estado)
             
-    while pila:
-        edoActual = pila.pop()
+    while noCalculados:
+        edoActual = noCalculados.pop()
         if transiciones[edoActual]['eps'] == ['-']:
             continue
         for edo in transiciones[edoActual]['eps']:
             if edo not in CE:
                 CE.append(edo)
-                pila.append(edo)
+                noCalculados.append(edo)
     return CE
 
 def moverA(transiciones, estados, simbolo):

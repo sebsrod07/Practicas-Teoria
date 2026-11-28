@@ -1,15 +1,19 @@
-a b c eps
-4
-q1 q2 q3 q4 q5 q6 q7 q8 q9
-q1
-1
-q9
-- - q2 -
-- - - q3
-- - - q4,q7
-q5 - - -
-- - - q6
-- - - q9,q3
-- q8 - -
-- - - q6
-- - - -
+a b eps
+13
+Edo0 Edo1 Edo2 Edo3 Edo4 Edo5 Edo6 Edo7 Edo8 Edo9 Edo10 Edo11 Edo12
+Edo0
+2
+Edo11 Edo12
+- - Edo1,Edo8
+- - Edo2,Edo7
+- - Edo3,Edo5
+- Edo4 -
+- - Edo5,Edo3
+Edo6 - -
+- - Edo7,Edo2
+- - Edo10
+- Edo9 -
+- - Edo10
+Edo11 - -
+- - Edo12
+- Edo12 -
